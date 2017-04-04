@@ -13,6 +13,5 @@ angular-cli-ghpages
 ```
 ## Add bootstrap
 ```
-install ng2-bootstrap and bootstrap
-npm install ng2-bootstrap bootstrap --save
+C:\git\repos\reactive-forms> npm install --save @ng-bootstrap/ng-bootstrap
 ```
