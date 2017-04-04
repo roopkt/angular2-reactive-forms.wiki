@@ -8,7 +8,9 @@ In order to push to git I run  below command in Visual studio code.
 ```
 
 ## push to github pages
-
+```
+angular-cli-ghpages
+```
 ## Add bootstrap
 ```
 install ng2-bootstrap and bootstrap
