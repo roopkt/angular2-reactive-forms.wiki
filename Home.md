@@ -13,5 +13,17 @@ angular-cli-ghpages
 ```
 ## Add bootstrap
 ```
-npm install --save @ng-bootstrap/ng-bootstrap
+npm install --save bootstrap
+```
+
+Then add below things in angular-cli.json file
+```json
+ "styles": [
+            "../node_modules/bootstrap/dist/css/bootstrap.css",
+            "styles.css"
+        ],
+        "scripts": [
+            "../node_modules/jquery/dist/jquery.min.js",
+            "../node_modules/bootstrap/dist/js/bootstrap.min.js"
+        ],
 ```
