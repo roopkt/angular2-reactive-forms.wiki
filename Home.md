@@ -12,11 +12,11 @@ In order to push to git I run  below command in Visual studio code.
 angular-cli-ghpages
 ```
 ## Add bootstrap
+ * run below npm script 
 ```
 npm install --save bootstrap
 ```
-
-Then add below things in angular-cli.json file
+ * Then add below things in angular-cli.json file
 ```json
  "styles": [
             "../node_modules/bootstrap/dist/css/bootstrap.css",
@@ -26,4 +26,8 @@ Then add below things in angular-cli.json file
             "../node_modules/jquery/dist/jquery.min.js",
             "../node_modules/bootstrap/dist/js/bootstrap.min.js"
         ],
+```
+ * add below in style.css
+```javascript
+@import "../node_modules/bootstrap/dist/css/bootstrap.min.css";
 ```
