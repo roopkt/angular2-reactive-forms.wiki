@@ -8,3 +8,9 @@ In order to push to git I run  below command in Visual studio code.
 ```
 
 ## push to github pages
+
+## Add bootstrap
+```
+install ng2-bootstrap and bootstrap
+npm install ng2-bootstrap bootstrap --save
+```
