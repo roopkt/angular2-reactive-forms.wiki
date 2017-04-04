@@ -17,7 +17,7 @@ angular-cli-ghpages
 npm install --save bootstrap
 ```
  * Then add below things in angular-cli.json file
-```json
+```javascript
  "styles": [
             "../node_modules/bootstrap/dist/css/bootstrap.css",
             "styles.css"
